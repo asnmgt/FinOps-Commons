@@ -63,13 +63,13 @@ h2 { font: 700 clamp(28px, 3.2vw, 40px)/1.15 var(--display); letter-spacing: -0.
 .card canvas { height: 290px; }
 .card p { background: #fff; border-radius: 8px; padding: 20px 22px; min-height: 80px; color: var(--soft); }
 
-/* Partner */
-.partner { padding-bottom: var(--gap-section); }
-.partner .cols { border-top: 1px solid var(--ink); padding-top: 32px; gap: 18px 64px; }
-.partner h2 { flex: 1 1 300px; }
-.partner .cols div { flex: 1.4 1 340px; font-size: 18px; color: var(--soft); }
-.partner p + p { margin-top: 14px; }
-.partner a { font-weight: 700; }
+/* Where it comes from */
+.origin { padding-bottom: var(--gap-section); }
+.origin .cols { border-top: 1px solid var(--ink); padding-top: 32px; gap: 18px 64px; }
+.origin h2 { flex: 1 1 300px; }
+.origin .cols div { flex: 1.4 1 340px; font-size: 18px; color: var(--soft); }
+.origin p + p { margin-top: 14px; }
+.origin a { font-weight: 700; }
 
 /* How it works */
 .how { background: var(--sand); }
