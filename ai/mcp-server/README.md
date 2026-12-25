@@ -1,6 +1,6 @@
-# Commons FinOps MCP Server
+# FinOps Commons MCP Server
 
-An [MCP](https://modelcontextprotocol.io) server that exposes the Commons FinOps policy templates and your local context to any MCP-compatible AI assistant — Claude Desktop, Cursor, Continue, Zed, Windsurf, and others.
+An [MCP](https://modelcontextprotocol.io) server that exposes the FinOps Commons policy templates and your local context to any MCP-compatible AI assistant — Claude Desktop, Cursor, Continue, Zed, Windsurf, and others.
 
 ## Why this exists
 
@@ -33,15 +33,15 @@ Edit `~/Library/Application Support/Claude/claude_desktop_config.json` (macOS) o
 ```json
 {
   "mcpServers": {
-    "commons-finops": {
+    "finops-commons": {
       "command": "python",
-      "args": ["/absolute/path/to/commons-finops/ai/mcp-server/server.py"]
+      "args": ["/absolute/path/to/finops-commons/ai/mcp-server/server.py"]
     }
   }
 }
 ```
 
-Restart Claude Desktop. In a new conversation, you should see the `commons-finops` server listed under Attach → Add from server.
+Restart Claude Desktop. In a new conversation, you should see the `finops-commons` server listed under Attach → Add from server.
 
 ### Cursor
 
@@ -50,9 +50,9 @@ Edit `~/.cursor/mcp.json` (or the workspace `.cursor/mcp.json`):
 ```json
 {
   "mcpServers": {
-    "commons-finops": {
+    "finops-commons": {
       "command": "python",
-      "args": ["/absolute/path/to/commons-finops/ai/mcp-server/server.py"]
+      "args": ["/absolute/path/to/finops-commons/ai/mcp-server/server.py"]
     }
   }
 }
@@ -70,7 +70,7 @@ Add to your Continue config `~/.continue/config.json`:
         "transport": {
           "type": "stdio",
           "command": "python",
-          "args": ["/absolute/path/to/commons-finops/ai/mcp-server/server.py"]
+          "args": ["/absolute/path/to/finops-commons/ai/mcp-server/server.py"]
         }
       }
     ]
@@ -85,10 +85,10 @@ In your `~/.config/zed/settings.json`:
 ```json
 {
   "context_servers": {
-    "commons-finops": {
+    "finops-commons": {
       "command": {
         "path": "python",
-        "args": ["/absolute/path/to/commons-finops/ai/mcp-server/server.py"]
+        "args": ["/absolute/path/to/finops-commons/ai/mcp-server/server.py"]
       }
     }
   }

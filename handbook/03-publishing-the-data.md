@@ -2,7 +2,7 @@
 
 **Status:** Drafting in progress. Section pending plain-language buildout.
 
-This is one of the five operator-spine sections of the Commons FinOps handbook. See [`00-overview.md`](./00-overview.md) for the shape of the spine and how each section is structured.
+This is one of the five operator-spine sections of the FinOps Commons handbook. See [`00-overview.md`](./00-overview.md) for the shape of the spine and how each section is structured.
 
 ## What this section will cover
 

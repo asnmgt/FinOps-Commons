@@ -1,4 +1,4 @@
-# Contributing to Commons FinOps
+# Contributing to FinOps Commons
 
 Thanks for being here. This repository is documented practice from running the financial and operations function of a 501(c)(3) fiscal sponsor for digital governance research. It is meant to compound across many practitioners, not stay locked to one.
 

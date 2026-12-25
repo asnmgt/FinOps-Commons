@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render a Commons FinOps template document with your local context.yaml.
+"""Render a FinOps Commons template document with your local context.yaml.
 
 Usage:
     python ai/render.py templates/policies/fiscal-policies-and-procedures-manual.md
@@ -139,7 +139,7 @@ def render_file(src: Path, dest: Path, ctx: dict[str, Any]) -> None:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Render Commons FinOps templates with your context.")
+    ap = argparse.ArgumentParser(description="Render FinOps Commons templates with your context.")
     ap.add_argument("paths", nargs="+", help="Template files or globs to render")
     ap.add_argument("--out", default="rendered", help="Output directory (default: rendered/)")
     ap.add_argument("--context", default=None, help="Path to context.yaml (default: auto-detect)")

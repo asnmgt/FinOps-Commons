@@ -1,6 +1,6 @@
 # AI plugin
 
-This folder makes the Commons FinOps policies usable by AI assistants against **your** organization's context — not the template defaults.
+This folder makes the FinOps Commons policies usable by AI assistants against **your** organization's context — not the template defaults.
 
 ## Contents
 

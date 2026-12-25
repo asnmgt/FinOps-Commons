@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""finops-init — interactive setup for Commons FinOps local context.
+"""finops-init — interactive setup for FinOps Commons local context.
 
 Prompts for the highest-value fields, writes context.yaml at the repo root,
 and adds it to .gitignore so private thresholds and org details are never
@@ -31,7 +31,7 @@ def prompt(label: str, default: str = "") -> str:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Initialize a Commons FinOps context.yaml")
+    ap = argparse.ArgumentParser(description="Initialize a FinOps Commons context.yaml")
     ap.add_argument("--non-interactive", action="store_true", help="Skip prompts, copy example verbatim")
     ap.add_argument("--overwrite", action="store_true", help="Replace an existing context.yaml")
     args = ap.parse_args()
@@ -48,7 +48,7 @@ def main() -> int:
         shutil.copy2(EXAMPLE, TARGET)
         print(f"Wrote {TARGET} from example (non-interactive).")
     else:
-        print("\nCommons FinOps — one-time setup")
+        print("\nFinOps Commons — one-time setup")
         print("=" * 60)
         print("Answer a few questions to generate your context.yaml. Press")
         print("Enter to accept the default. You can edit the file later.\n")
@@ -158,7 +158,7 @@ schema_version: "0.1"
         with GITIGNORE.open("a", encoding="utf-8") as f:
             if gi and not gi.endswith("\n"):
                 f.write("\n")
-            f.write("\n# Local Commons FinOps context (created by finops-init)\ncontext.yaml\ncontext.yml\nrendered/\n")
+            f.write("\n# Local FinOps Commons context (created by finops-init)\ncontext.yaml\ncontext.yml\nrendered/\n")
         print(f"Added context.yaml to {GITIGNORE.name}")
 
     print("\nNext steps:")

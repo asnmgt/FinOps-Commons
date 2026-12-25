@@ -1,4 +1,6 @@
-# Commons FinOps
+# FinOps Commons
+
+*Also known as FO Commons. Formerly Commons FinOps.*
 
 **An open-source FinOps standard for fiscal sponsors, cores, and the projects they host. Grounded in Ostrom's eight design principles for commons governance.**
 
@@ -6,7 +8,7 @@ If you fund open source, run a fiscal sponsor, host research software, or operat
 
 ## What this is
 
-Commons FinOps is three things in one repo:
+FinOps Commons is three things in one repo:
 
 1. **An operations and finance handbook.** Plain-language guidance anchored in real compliance frameworks: nonprofit GAAP (FASB ASC 958), federal Uniform Guidance (2 CFR 200), OFAC sanctions, 1099/W-8/W-9, restricted fund accounting, and clean monthly close discipline. Written by an operator, for operators.
 
@@ -23,7 +25,7 @@ Funders today move money to fiscal sponsors, who hold restricted funds on behalf
 - Auditors keep finding the same problems in new organizations because nobody publishes a how-to.
 - Operators reinvent the wheel at every shop because the standard hasn't been written down.
 
-Commons FinOps publishes the standard so the next operator can inherit the work instead of paying the reinvention tax. The schema makes that work machine-readable so funders and agents can read it without asking the operator to translate.
+FinOps Commons publishes the standard so the next operator can inherit the work instead of paying the reinvention tax. The schema makes that work machine-readable so funders and agents can read it without asking the operator to translate.
 
 ## Automation is a first-class concern
 
@@ -39,7 +41,7 @@ Funders are signaling clearly that **automation is now a requirement, not a luxu
 | [`foundation/`](./foundation) | Ostrom's eight principles as the theoretical foundation. The narrative as delivered at UN Open Source Week, June 22, 2026. The spoken cut. |
 | [`readiness/`](./readiness) | The Foundation Readiness Guide. A two-sided diagnostic for projects evaluating whether they're ready to be hosted, and for sponsors evaluating whether to take a project on. |
 | [`glossary/`](./glossary) | The Commons Language Glossary. Translates commons theory, OSS funding vocabulary, and traditional nonprofit finance into a single working vocabulary. |
-| [`case-studies/`](./case-studies) | Year-one record of Commons FinOps practice at Metagov. The Atlas Computing transition. The AWS gift reconciliation episode ($75K real receipt, $225K apparent value, fully traced). The endowment proposal. The systems stack. |
+| [`case-studies/`](./case-studies) | Year-one record of FinOps Commons practice at Metagov. The Atlas Computing transition. The AWS gift reconciliation episode ($75K real receipt, $225K apparent value, fully traced). The endowment proposal. The systems stack. |
 | [`templates/`](./templates) | Operational templates: funding-block YAML template, monthly close checklist, audit-readiness checklist, sponsee onboarding checklist. |
 | [`templates/policies/`](./templates/policies) | Four ready-to-adopt policy templates: Fiscal Policies & Procedures Manual, Financial Guidelines for Sponsored Projects, Expense Classification Guidelines, and Fiscal Project Onboarding Guide. Fully org-agnostic — token-templated with `{{ORG_NAME}}`, `{{THRESHOLD_DFO_REVIEW}}`, etc. |
 | [`ai/`](./ai) | Local-context configuration + Model Context Protocol server that renders these templates against your organization's values and serves them to Claude Desktop, Cursor, Continue, Zed, and other MCP-compatible AI assistants. |

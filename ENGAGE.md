@@ -1,8 +1,8 @@
-# How to Engage with Commons FinOps
+# How to Engage with FinOps Commons
 
-Commons FinOps is an open-source FinOps standard for fiscal sponsors and the cores they host, grounded in Ostrom's eight design principles for commons governance. The repository, schema, and handbook are openly licensed (CC BY 4.0 docs, MIT code). Engagement beyond the repository is offered at three layers: community (open and free), diagnostic (paid, scoped), and embedded (paid, ongoing). The choice depends on where your institution is and what you need next.
+FinOps Commons is an open-source FinOps standard for fiscal sponsors and the cores they host, grounded in Ostrom's eight design principles for commons governance. The repository, schema, and handbook are openly licensed (CC BY 4.0 docs, MIT code). Engagement beyond the repository is offered at three layers: community (open and free), diagnostic (paid, scoped), and embedded (paid, ongoing). The choice depends on where your institution is and what you need next.
 
-If you are unsure which layer fits, open a [GitHub issue](https://github.com/asnmgt/commons-finops/issues) or email andrew@asnmgt.com with a short description of your context. A 20-minute call is usually enough to point you to the right starting place.
+If you are unsure which layer fits, open a [GitHub issue](https://github.com/asnmgt/finops-commons/issues) or email andrew@asnmgt.com with a short description of your context. A 20-minute call is usually enough to point you to the right starting place.
 
 ---
 
@@ -14,7 +14,7 @@ Beyond the repo, community engagement happens in three places:
 
 - **GitHub issues and pull requests** on this repository. Corrections, extensions, new templates, case studies from your own institution, translations into adjacent governance frames. See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for the intake process.
 - **Working group sessions** (in development). A monthly call modeled on the SciOS Resilient Data Futures working group and similar OSS funding peer rooms. Open to fiscal sponsors, foundation finance and operations leads, OSS funding designers, and digital governance researchers who want to stress-test methodology, share templates, and compare operating contexts. Watch the repo or email to be added when the cadence launches.
-- **Conference and workshop participation**. Commons FinOps work has been presented at the UN Open Source Week funder gathering (NYC, June 22, 2026) and submitted to the Institute of Open Science Practices showcase (Leiden, Q3/Q4 2026). If your event is in this neighborhood, reach out.
+- **Conference and workshop participation**. FinOps Commons work has been presented at the UN Open Source Week funder gathering (NYC, June 22, 2026) and submitted to the Institute of Open Science Practices showcase (Leiden, Q3/Q4 2026). If your event is in this neighborhood, reach out.
 
 Cost: free.
 
@@ -36,7 +36,7 @@ Cost: fixed-fee diagnostic pricing. Quoted on scope after an intake call.
 
 ## Layer 3: Embedded (paid, ongoing fractional engagement)
 
-For institutions that need Commons FinOps as a sustained operational function, fractional embedded engagement through ASN Management LLC takes the diagnostic-and-recommend pattern and converts it into doing-the-work-with-you. Used by organizations that need a finance and operations leader but cannot or should not hire one full-time yet.
+For institutions that need FinOps Commons as a sustained operational function, fractional embedded engagement through ASN Management LLC takes the diagnostic-and-recommend pattern and converts it into doing-the-work-with-you. Used by organizations that need a finance and operations leader but cannot or should not hire one full-time yet.
 
 Embedded engagement typically includes:
 
@@ -47,7 +47,7 @@ Embedded engagement typically includes:
 - Treasury policy and digital asset workflow design where applicable
 - Documentation transfer: every artifact created in the engagement becomes the institution's own operating system, not a deliverable that walks out the door when the engagement ends
 
-A typical engagement runs 90 days minimum (a Commons FinOps Charter sprint to stand up the operational dataset) and often extends into ongoing retainer for monitoring, audit support, and board cycle work.
+A typical engagement runs 90 days minimum (a FinOps Commons Charter sprint to stand up the operational dataset) and often extends into ongoing retainer for monitoring, audit support, and board cycle work.
 
 Cost: monthly retainer, quoted on scope.
 
@@ -55,7 +55,7 @@ Cost: monthly retainer, quoted on scope.
 
 ## Speaking, workshops, and advisory
 
-For institutions, conferences, working groups, and funder networks that want a structured session on Commons FinOps, Ostrom's eight principles as operational requirements, the core-and-satellite OSS funding model, or fiscal sponsorship infrastructure design, advisory and workshop engagements are available.
+For institutions, conferences, working groups, and funder networks that want a structured session on FinOps Commons, Ostrom's eight principles as operational requirements, the core-and-satellite OSS funding model, or fiscal sponsorship infrastructure design, advisory and workshop engagements are available.
 
 Past and upcoming venues:
 
@@ -71,7 +71,7 @@ Cost: speaking fee or workshop fee on scope.
 
 - Email: andrew@asnmgt.com
 - Practice: [ASN Management LLC](https://asnmgt.com)
-- Repository issues: [github.com/asnmgt/commons-finops/issues](https://github.com/asnmgt/commons-finops/issues)
+- Repository issues: [github.com/asnmgt/finops-commons/issues](https://github.com/asnmgt/finops-commons/issues)
 - Currently: Finance and Operations Director, [Metagov Inc.](https://metagov.org)
 
-A 20-minute intake call is the usual first step. Bring your context, your funder situation, and your operating questions. We will figure out together which layer fits and whether Commons FinOps is the right next move for your institution.
+A 20-minute intake call is the usual first step. Bring your context, your funder situation, and your operating questions. We will figure out together which layer fits and whether FinOps Commons is the right next move for your institution.

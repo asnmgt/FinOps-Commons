@@ -1,5 +1,5 @@
 # Foundation Readiness Guide
-## Commons FinOps · A two-sided diagnostic for fiscal sponsors and the projects they host
+## FinOps Commons · A two-sided diagnostic for fiscal sponsors and the projects they host
 
 **By Andrew Ngeseyan · ASN Management LLC · Finance and Operations Director, Metagov**
 
@@ -9,13 +9,13 @@
 
 Fiscal sponsorship produces a specific kind of misunderstanding at intake. The prospective sponsee walks in convinced they are ready to be hosted. The sponsor, if it is doing its job, is running a different checklist entirely. Neither party is wrong, but they are often solving for different things, and when that gap goes unspoken, the intake produces problems that surface six months later in an audit, a transfer agreement, or a funder compliance call.
 
-This guide is for both parties at once. It names what "foundation readiness" actually means in a Commons FinOps frame, gives each side a practical diagnostic, and works through the real cases that taught the lessons written here. The Atlas Computing transition. The AWS gift reconciliation. Metagov's 2026 sponsee pipeline. These are not hypothetical examples. They are the live test cases.
+This guide is for both parties at once. It names what "foundation readiness" actually means in a FinOps Commons frame, gives each side a practical diagnostic, and works through the real cases that taught the lessons written here. The Atlas Computing transition. The AWS gift reconciliation. Metagov's 2026 sponsee pipeline. These are not hypothetical examples. They are the live test cases.
 
 I have run the finance and operations function of a fiscally sponsored research network. I have channeled more than $27 million in business activity over 18 years across 16 clean federal and state audits at Community Roots. What follows is what I know from doing the work.
 
 ---
 
-## Part One: What "Foundation Readiness" Means in the Commons FinOps Frame
+## Part One: What "Foundation Readiness" Means in the FinOps Commons Frame
 
 The phrase "foundation readiness" gets used loosely. In practice it means two distinct things that need to stay separate.
 
@@ -25,7 +25,7 @@ For a fiscal sponsor evaluating intake, foundation readiness means: your institu
 
 Neither of these definitions is about prestige or polish. They are both about operational capacity. Can the sponsor hold the complexity this project brings? Can the project be held without generating noise that drowns the sponsor's existing portfolio?
 
-A Commons FinOps framing adds one more layer. The fiscal sponsor is not a passive conduit, it is the institutional home of the work it hosts. That is a different relationship than a mailbox arrangement. It requires the sponsor to take the project's work seriously as a mission question, not just a due diligence checkbox. And it requires the project to understand that the sponsor's compliance obligations, audit history, and funder relationships are real structural constraints, not bureaucratic preferences.
+A FinOps Commons framing adds one more layer. The fiscal sponsor is not a passive conduit, it is the institutional home of the work it hosts. That is a different relationship than a mailbox arrangement. It requires the sponsor to take the project's work seriously as a mission question, not just a due diligence checkbox. And it requires the project to understand that the sponsor's compliance obligations, audit history, and funder relationships are real structural constraints, not bureaucratic preferences.
 
 ---
 
