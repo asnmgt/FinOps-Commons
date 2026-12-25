@@ -1,5 +1,5 @@
 """
-Commons FinOps funding-block validator (v0.1).
+FinOps Commons funding-block validator (v0.1).
 
 Checks a YAML funding block against the v0.1 proposed schema.
 

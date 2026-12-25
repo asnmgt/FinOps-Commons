@@ -1,5 +1,5 @@
 # =============================================================================
-# Commons FinOps — local context configuration
+# FinOps Commons — local context configuration
 # =============================================================================
 #
 # Copy this file to `context.yaml` in the repo root (it's gitignored) and
@@ -127,5 +127,5 @@ local:
 # ------------------------------------------------------------
 # VERSION
 # ------------------------------------------------------------
-# The Commons FinOps schema version this context targets. Do not edit.
+# The FinOps Commons schema version this context targets. Do not edit.
 schema_version: "0.1"

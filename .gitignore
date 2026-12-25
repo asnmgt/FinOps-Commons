@@ -28,7 +28,7 @@ TODO.local.md
 *.patch
 *.tar.gz
 
-# Local Commons FinOps context (created by finops-init)
+# Local FinOps Commons context (created by finops-init)
 context.yaml
 context.yml
 pack.yaml

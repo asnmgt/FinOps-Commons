@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Commons FinOps MCP server.
+"""FinOps Commons MCP server.
 
 Exposes the rendered policy templates and your local context as MCP
 resources and tools that AI assistants (Claude Desktop, Cursor, Continue,
@@ -27,9 +27,9 @@ Wire up (Claude Desktop):
     Add to ~/Library/Application Support/Claude/claude_desktop_config.json:
     {
       "mcpServers": {
-        "commons-finops": {
+        "finops-commons": {
           "command": "python",
-          "args": ["/absolute/path/to/commons-finops/ai/mcp-server/server.py"]
+          "args": ["/absolute/path/to/finops-commons/ai/mcp-server/server.py"]
         }
       }
     }
@@ -72,7 +72,7 @@ except ImportError:
         sys.exit(1)
 
 
-mcp = _Server("commons-finops")
+mcp = _Server("finops-commons")
 
 
 def _policies() -> dict[str, Path]:
@@ -249,7 +249,7 @@ def search_policies(query: str, context_lines: int = 2) -> str:
 @mcp.prompt()
 def classify_expense(description: str, amount: str = "", vendor: str = "") -> str:
     """Ask the AI to classify a spend using the Expense Classification Guidelines."""
-    return f"""You have access to the Commons FinOps policy documents via the `finops://` resources.
+    return f"""You have access to the FinOps Commons policy documents via the `finops://` resources.
 
 Please classify this expense using the rules in `finops://policies/expense-classification-guidelines`:
 

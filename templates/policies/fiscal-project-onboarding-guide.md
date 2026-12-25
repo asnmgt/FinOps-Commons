@@ -1,6 +1,6 @@
-> **Template document — Commons FinOps.**
+> **Template document — FinOps Commons.**
 >
-> This is an org-agnostic policy template from the [Commons FinOps](https://github.com/asnmgt/commons-finops) repository. Placeholder tokens like `{{ORG_NAME}}`, `{{THRESHOLD_DFO_REVIEW}}`, and `{{PLATFORM_FISCAL_HOST}}` are resolved from your local `context.yaml`.
+> This is an org-agnostic policy template from the [FinOps Commons](https://github.com/asnmgt/finops-commons) repository. Placeholder tokens like `{{ORG_NAME}}`, `{{THRESHOLD_DFO_REVIEW}}`, and `{{PLATFORM_FISCAL_HOST}}` are resolved from your local `context.yaml`.
 >
 > **To use this template:**
 > 1. Run `python ai/init.py` from the repo root, or copy [`ai/context.example.yaml`](../../ai/context.example.yaml) to `context.yaml` and fill it in.

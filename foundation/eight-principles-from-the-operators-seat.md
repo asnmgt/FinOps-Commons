@@ -1,6 +1,8 @@
 # The Eight Principles, Read from the Operator's Seat
 ## A Commons FinOps narrative for the OSS Funding Workshop, June 22, 2026
 
+*Note: this is the talk as given in June 2026. The project was then called Commons FinOps. It is now FinOps Commons, also known as FO Commons.*
+
 **By Andrew Ngeseyan · ASN Management LLC · Finance and Operations Director, Metagov**
 
 ---

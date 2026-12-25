@@ -1,6 +1,6 @@
 # Schema
 
-The Commons FinOps machine-readable specifications.
+The FinOps Commons machine-readable specifications.
 
 - [`SCHEMA.md`](./SCHEMA.md) — the funding-block v0.1 specification in plain language.
 - [`funding-block-v0.1.yaml`](./funding-block-v0.1.yaml) — the canonical schema reference.

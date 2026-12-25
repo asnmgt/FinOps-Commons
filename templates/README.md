@@ -1,6 +1,6 @@
 # Templates
 
-Operational artifacts that operationalize the Commons FinOps methodology. Battle-tested in real organizations.
+Operational artifacts that operationalize the FinOps Commons methodology. Battle-tested in real organizations.
 
 ## Planned templates (roadmap)
 

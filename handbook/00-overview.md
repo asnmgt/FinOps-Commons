@@ -1,6 +1,6 @@
 # Handbook Overview
 
-The Commons FinOps handbook is structured as five plain-language sections. Each section is anchored in a real compliance framework or accounting standard, calls out where automation belongs, and points to the templates and schema artifacts that operationalize the guidance.
+The FinOps Commons handbook is structured as five plain-language sections. Each section is anchored in a real compliance framework or accounting standard, calls out where automation belongs, and points to the templates and schema artifacts that operationalize the guidance.
 
 Read in order if you're new. Jump straight to the section you need if you're not.
 
