@@ -1,24 +1,21 @@
-@font-face { font-family: 'Courier Prime'; src: url(fonts/courier-prime-latin-400-normal.woff2) format('woff2'); font-weight: 400; font-display: swap; }
-@font-face { font-family: 'Courier Prime'; src: url(fonts/courier-prime-latin-700-normal.woff2) format('woff2'); font-weight: 700; font-display: swap; }
-
 :root {
   --ink: #1C2430; --soft: #4A5462; --paper: #FAFAF7; --night: #10161F;
   --teal: #0B7A75; --teal-deep: #075B57; --gold: #FFC876; --sand: #FFEBCB; --orange: #E8622C;
-  --display: 'Courier Prime', 'Courier New', Courier, monospace;
+  --font: Arial, Helvetica, sans-serif;
   --gutter: clamp(18px, 4vw, 48px);
   --gap-section: clamp(64px, 8vw, 104px);
   --pad-band: clamp(56px, 7vw, 92px);
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 Arial, Helvetica, sans-serif; overflow-x: clip; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 var(--font); overflow-x: clip; }
 h1, h2, h3, p, dl, dd, ol { margin: 0; }
 canvas { display: block; width: 100%; }
 a { color: var(--ink); }
 a:hover { color: var(--teal); }
 a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
 [tabindex="-1"]:focus { outline: 0; }
-h2 { font: 700 clamp(28px, 3.2vw, 40px)/1.15 var(--display); letter-spacing: -0.03em; }
+h2 { font: 700 clamp(29px, 3.3vw, 42px)/1.15 var(--font); letter-spacing: -0.03em; }
 .wrap { max-width: 1240px; margin-inline: auto; padding-inline: var(--gutter); }
 .cols { display: flex; flex-wrap: wrap; }
 .cols > * { min-width: 0; }
@@ -32,13 +29,13 @@ h2 { font: 700 clamp(28px, 3.2vw, 40px)/1.15 var(--display); letter-spacing: -0.
 /* Header and hero */
 .hero { background: linear-gradient(#FFD79A 0, var(--sand) 380px, var(--paper) 860px); }
 .top { padding-top: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; }
-.brand { font: 700 25px/1.55 var(--display); letter-spacing: -0.6px; text-decoration: none; white-space: nowrap; }
+.brand { font: 700 25px/1.55 var(--font); letter-spacing: -0.6px; text-decoration: none; white-space: nowrap; }
 .links { display: flex; flex-wrap: wrap; gap: 4px 28px; font-weight: 700; }
 .links a { text-decoration: none; padding: 10px 0; }
 .top .cta { padding: 11px 24px; }
 .intro { text-align: center; padding: 0 var(--gutter) 72px; }
 .intro canvas { max-width: 1240px; height: clamp(340px, 37vw, 470px); margin: 14px auto 26px; }
-.intro h1 { font: 400 clamp(20px, 7.2vw, 64px)/1.1 var(--display); letter-spacing: -0.03em; }
+.intro h1 { font: 400 clamp(26px, 8.4vw, 66px)/1.1 var(--font); letter-spacing: -0.03em; }
 .word { display: block; font-weight: 700; color: var(--teal); transition: opacity .22s; }
 .word.out { opacity: 0; }
 .intro p { margin: 24px auto 0; max-width: 740px; font-size: 19px; color: var(--soft); }
@@ -130,7 +127,7 @@ footer nav a { padding: 10px 0; }
 
 @media (max-width: 760px) {
   .top { column-gap: 8px; }
-  .top .brand { font-size: clamp(17px, 5.4vw, 22px); }
+  .top .brand { font-size: clamp(16px, 5.1vw, 22px); }
   .top .cta { padding-inline: 18px; }
   .links { order: 3; width: 100%; justify-content: space-between; font-size: 15px; column-gap: 6px; }
 }
