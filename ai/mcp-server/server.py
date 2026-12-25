@@ -11,12 +11,14 @@ Resources:
   finops://policies/expense-classification-guidelines
   finops://context/local
   finops://context/full
+  finops://context-pack
 
 Tools:
   render_policy(name)         Render a single policy with your context
   lookup_variable(name)       Return the resolved value of a context variable
   list_policies()             List available policy documents
   search_policies(query)      Case-insensitive substring search across rendered docs
+  get_context_pack()          Return one project's Finance Context Pack
 
 Install:
     pip install mcp pyyaml
@@ -47,10 +49,12 @@ AI_DIR = REPO_ROOT / "ai"
 POLICIES_DIR = REPO_ROOT / "templates" / "policies"
 
 sys.path.insert(0, str(AI_DIR))
+sys.path.insert(0, str(AI_DIR / "context-pack"))
 try:
     from render import load_context, render, TOKEN_MAP, resolve_token  # noqa: E402
+    import build_pack  # noqa: E402
 except ImportError as e:
-    print(f"ERROR: could not import render.py: {e}", file=sys.stderr)
+    print(f"ERROR: could not import the ai/ modules: {e}", file=sys.stderr)
     sys.exit(1)
 
 # The `mcp` SDK exposes the high-level server class under two different names
@@ -120,6 +124,24 @@ def full_context() -> str:
     return yaml.safe_dump(ctx, sort_keys=False, allow_unicode=True)
 
 
+def _context_pack() -> str:
+    # Never fall back to the example here: made-up numbers could pass for real ones.
+    if not build_pack.PACK.exists():
+        return ("No context pack is set up. Copy ai/context-pack/pack.example.yaml to pack.yaml "
+                "at the repo root and fill it in.")
+    try:
+        files, _, _ = build_pack.build(build_pack.PACK)
+    except Exception as e:  # a bad file must not take the policies down with it
+        return f"The context pack was not built, so do not answer from it. Fix these first:\n{e}"
+    return "\n\n---\n\n".join(files.values())
+
+
+@mcp.resource("finops://context-pack")
+def context_pack_resource() -> str:
+    """Return one project's Finance Context Pack: facts, money rules, position, tested questions, limits."""
+    return _context_pack()
+
+
 @mcp.resource("finops://policies")
 def policies_index() -> str:
     """Index of available policy documents in this repo."""
@@ -153,6 +175,12 @@ def _first_heading(path: Path) -> str:
 def list_policies() -> list[str]:
     """List available policy documents in this repo."""
     return list(_policies().keys())
+
+
+@mcp.tool()
+def get_context_pack() -> str:
+    """Return the project's Finance Context Pack. Read it before answering questions about grants, cash or commitments."""
+    return _context_pack()
 
 
 @mcp.tool()

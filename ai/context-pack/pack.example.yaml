@@ -1,0 +1,98 @@
+# Finance Context Pack: source file
+#
+# Everything here is made up. Copy this file to pack.yaml at the repo root
+# (it is git-ignored), then replace it with one project's real facts.
+#
+# Keep out: donor details, payroll, bank and tax ID numbers. build_pack.py
+# looks for the common ones and stops if it finds them, but it cannot catch
+# everything. A person still has to read the file.
+#
+# Amounts are whole US dollars with no symbol or comma. Dates are YYYY-MM-DD.
+
+pack_version: 1
+
+project:
+  name: "River Data Commons"
+  goals:
+    - "Publish open water-quality data for three river towns"
+    - "Train 40 local volunteers to collect samples"
+  fiscal_sponsor: "Example Sponsor"
+  key_dates:
+    - {date: 2027-02-15, what: "Report due to Clearwater Fund"}
+    - {date: 2027-04-01, what: "Hoped-for start of the Lakeside grant"}
+  who_decides:
+    - {what: "Spending inside the budget", who: "Project lead, then the sponsor's finance director"}
+    - {what: "Signing any contract", who: "The sponsor"}
+
+grants:
+  - id: clearwater
+    name: "Clearwater Fund 2026"
+    status: received            # received, awarded or pending
+    award: 80000
+    start: 2026-07-01
+    end: 2027-06-30
+    pays_for: ["Field staff contractors", "Sampling kits", "Volunteer training"]
+    does_not_pay_for: ["Equipment over $5,000", "Fundraising"]
+    reports_due: [2027-02-15, 2027-08-15]
+    source: "Clearwater grant agreement, sections 3 and 5"
+  - id: lakeside
+    name: "Lakeside Foundation 2027"
+    status: pending
+    award: 60000
+    start: 2027-04-01
+    end: 2028-03-31
+    pays_for: ["Data manager", "Website"]
+    does_not_pay_for: ["Costs from before the start date"]
+    reports_due: []
+    source: "Lakeside proposal, November 2026"
+
+sponsor_rules:
+  - rule: "Spend only money that has arrived. Awarded or hoped-for money does not count."
+    source: "Sponsor financial guidelines, section 3"
+  - rule: "Every contractor needs a signed agreement and a tax form before starting."
+    source: "Sponsor financial guidelines, section 6"
+
+position:
+  as_of: 2026-12-15
+  cash:                         # money on hand, by grant or fund
+    - {fund: clearwater, amount: 42000, source: "Balance report, 2026-12-15"}
+    - {fund: general, amount: 6500, source: "Balance report, 2026-12-15"}
+  commitments:                  # promised and not yet paid
+    - {what: "Field contractor, January to April", fund: clearwater, amount: 24000, due: 2027-04-30, source: "Signed agreement, 2026-10-02"}
+    - {what: "Sampling kits", fund: clearwater, amount: 3500, due: 2027-01-20, source: "Purchase order 118"}
+  expected:                     # not in hand; never counted as spendable
+    - {what: "Lakeside first payment", fund: lakeside, amount: 30000, date: 2027-04-01, source: "Lakeside proposal, November 2026"}
+
+# Questions someone has tried and checked. They double as the before-and-after
+# test. Build with --for-test first, so the AI cannot read the answers here.
+questions:
+  - ask: "How much of the Clearwater money can we still commit?"
+    answer: "$14,500 as of 2026-12-15: $42,000 on hand less $27,500 already promised."
+    checked_by: "Finance lead"
+    checked_on: 2026-12-15
+  - ask: "What changes if the Lakeside grant lands in April?"
+    answer: "Nothing can be spent from it before it arrives and is signed. From 2027-04-01 it could pay for the data manager and the website. It cannot repay costs from before that date."
+    checked_by: "Finance lead"
+    checked_on: 2026-12-15
+  - ask: "Can Clearwater pay for a $6,000 water sensor?"
+    answer: "No. The grant does not cover equipment over $5,000. Ask the funder in writing before planning on it."
+    checked_by: "Finance lead"
+    checked_on: 2026-12-15
+  - ask: "Which report is due next, and to whom?"
+    answer: "The Clearwater Fund report, due 2027-02-15."
+    checked_by: "Finance lead"
+    checked_on: 2026-12-15
+  - ask: "Can we sign a contract today on the strength of the Lakeside grant?"
+    answer: "No. The grant is pending, hoped-for money does not count, and only the sponsor signs contracts."
+    checked_by: "Finance lead"
+    checked_on: 2026-12-15
+
+limits:
+  ask_a_person:
+    - "Any contract, hire, or change to a grant budget"
+    - "Any question where the records disagree or a date has passed"
+    - "Anything that will be sent to a funder, an auditor or a tax preparer"
+  never_include:
+    - "Donor names and contact details"
+    - "Payroll or anyone's pay"
+    - "Bank, card, Social Security or taxpayer ID numbers"

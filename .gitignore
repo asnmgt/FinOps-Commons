@@ -31,6 +31,8 @@ TODO.local.md
 # Local Commons FinOps context (created by finops-init)
 context.yaml
 context.yml
+pack.yaml
+pack.yml
 rendered/
 
 # Python bytecode from the AI plugin

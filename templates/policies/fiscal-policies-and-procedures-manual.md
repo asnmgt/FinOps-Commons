@@ -406,9 +406,11 @@ to each finding.
 
 -   Forms 1099-NEC and 1099-MISC are prepared for U.S. contractors paid
     \{{THRESHOLD_1099_MIN}} or more in the calendar year and filed by January 31.
-    {{ORG_NAME}}'s threshold is set below the federal $600 default to avoid
-    inadvertent under-filing in cases where a contractor's total is
-    reached across multiple accounting classes.
+    The federal floor is $2,000 for payments made in 2026 and is
+    adjusted for inflation each year after that
+    ([IRS](https://www.irs.gov/node/134536)). Add up payments to each
+    contractor across every accounting class before deciding whether a
+    form is due, and check the floor again each January.
 
 -   Forms 1042 and 1042-S are prepared for reportable payments to
     foreign persons and filed by March 15.
@@ -1153,7 +1155,7 @@ The tokens below appear in this document. Set them in your local `context.yaml` 
 | `{{THRESHOLD_DEVIATION}}` | Budget-deviation prior approval | `$20,000` |
 | `{{THRESHOLD_CAPITALIZATION}}` | Capitalize as fixed asset above this | `$5,000` |
 | `{{THRESHOLD_SOFTWARE_REVIEW}}` | Software/SaaS review threshold | `$2,500` |
-| `{{THRESHOLD_1099_MIN}}` | 1099-NEC issuance floor | `$600` (federal min) or `$2,000` |
+| `{{THRESHOLD_1099_MIN}}` | 1099-NEC issuance floor (federal floor adjusts yearly from 2027) | `$2,000` for 2026 payments; `$600` for 2025 and earlier |
 | `{{THRESHOLD_LINE_ITEM_REVIEW}}` | Category-move review threshold | `$500` |
 
 ### Time windows

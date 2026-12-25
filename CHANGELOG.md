@@ -5,6 +5,10 @@ All notable changes to Commons FinOps are recorded here. Format: [Keep a Changel
 ## [unreleased]
 
 ### Added
+- **`ai/context-pack/`**: the Finance Context Pack. Turns one project's grant terms, commitments, latest numbers and checked questions into short files any AI can read.
+  - `pack.example.yaml`: a made-up project to copy. The real `pack.yaml` is git-ignored.
+  - `build_pack.py`: checks the file, does the arithmetic, flags old numbers, and stops on common kinds of private data. `--for-test` leaves out the answers and writes a scoring sheet.
+  - The MCP server now offers the pack as `finops://context-pack` and `get_context_pack()`.
 - **`templates/policies/`**: four org-agnostic policy templates adapted from live fiscal-sponsor practice.
   - `fiscal-policies-and-procedures-manual.md`: full nonprofit fiscal-policy manual (accounting, internal controls, revenue, expenses, assets, digital assets, fiscal sponsorship annex).
   - `financial-guidelines-for-sponsored-projects.md`: sponsee-facing companion doc — what counts as an in-books expense, how to code it, approval matrix, worked examples.
@@ -16,6 +20,9 @@ All notable changes to Commons FinOps are recorded here. Format: [Keep a Changel
   - `init.py`: interactive setup CLI that writes `context.yaml` at the repo root and adds it to `.gitignore`.
   - `render.py`: token-substitution renderer. Missing tokens render as `[SET IN CONTEXT.YAML: TOKEN]` so gaps are visible, not silent.
   - `mcp-server/`: [Model Context Protocol](https://modelcontextprotocol.io) server exposing rendered policies and local context as resources and tools. Wires up to Claude Desktop, Cursor, Continue, Zed, Windsurf, and any MCP-compatible client with a short JSON config snippet. Includes turnkey prompts for `classify_expense` and `approval_check`.
+
+### Fixed
+- **1099 floor**: sample settings and policy templates now use $2,000, the federal floor for payments made in 2026 ([IRS](https://www.irs.gov/node/134536)). It was $600 through 2025 and adjusts yearly from 2027. Anyone with an existing `context.yaml` should update `s1099_min` by hand.
 
 ### Changed
 - **`.gitignore`**: added `context.yaml`, `context.yml`, `rendered/`, and `__pycache__/` so private organizational values and generated output stay out of version control.

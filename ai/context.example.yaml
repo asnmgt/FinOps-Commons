@@ -39,7 +39,7 @@ thresholds:
   deviation: "$20,000"           # Budget-deviation prior approval
   capitalization: "$5,000"       # Capitalize as fixed asset above this
   software_review: "$2,500"      # Software / SaaS review threshold
-  s1099_min: "$600"              # 1099-NEC issuance floor ($600 federal min)
+  s1099_min: "$2,000"            # 1099-NEC floor. Federal: $2,000 for 2026 payments; adjusts yearly from 2027
   line_item_review: "$500"       # Category-move review threshold
 
 # ------------------------------------------------------------

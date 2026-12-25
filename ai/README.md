@@ -9,6 +9,7 @@ This folder makes the Commons FinOps policies usable by AI assistants against **
 | [`context.example.yaml`](./context.example.yaml) | Reference schema for your local context. Documents every placeholder token used across `templates/policies/`. |
 | [`init.py`](./init.py) | Interactive setup CLI. Prompts for the highest-value fields and writes `context.yaml` at the repo root (git-ignored). |
 | [`render.py`](./render.py) | Renders any template file with your context. `{{TOKEN}}` → value from `context.yaml`. Missing tokens render as `[SET IN CONTEXT.YAML: TOKEN]` so they're obvious. |
+| [`context-pack/`](./context-pack) | Finance Context Pack: one project's grant terms, commitments, latest numbers and tested questions, as short files for any AI. |
 | [`mcp-server/`](./mcp-server) | Model Context Protocol server. Exposes rendered policies + your local context as resources and tools to Claude Desktop, Cursor, Continue, Zed, and any other MCP client. See [`mcp-server/README.md`](./mcp-server/README.md). |
 
 ## Quick start

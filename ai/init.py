@@ -104,7 +104,7 @@ thresholds:
   deviation: "{deviation}"
   capitalization: "{capitalization}"
   software_review: "$2,500"
-  s1099_min: "$600"
+  s1099_min: "$2,000"
   line_item_review: "$500"
 
 windows:
