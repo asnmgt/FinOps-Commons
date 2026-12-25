@@ -25,7 +25,8 @@ All notable changes to FinOps Commons are recorded here. Format: [Keep a Changel
 - **1099 floor**: sample settings and policy templates now use $2,000, the federal floor for payments made in 2026 ([IRS](https://www.irs.gov/node/134536)). It was $600 through 2025 and adjusts yearly from 2027. Anyone with an existing `context.yaml` should update `s1099_min` by hand.
 
 ### Changed
-- **Name**: Commons FinOps is now FinOps Commons, also known as FO Commons. The repository is now `asnmgt/finops-commons`, and the MCP server is now called `finops-commons`. Existing setups keep working. The June 2026 talk keeps the old name, and the schema keeps its `commonsfinops.org` identifier so files that point to it still match.
+- **Name**: Commons FinOps is now FinOps Commons, also known as FO Commons. The repository is now `asnmgt/finops-commons`, and the MCP server is now called `finops-commons`. Existing setups keep working. The June 2026 talk keeps the old name.
+- **Schema address**: the funding block schema now uses `focommons.org` in `$schema` and `$id`. The old address, `commonsfinops.org`, never led anywhere. If you copied the old address into a file, update it.
 - **`.gitignore`**: added `context.yaml`, `context.yml`, `rendered/`, and `__pycache__/` so private organizational values and generated output stay out of version control.
 - **README.md**: added a top-level section pointing readers to `templates/policies/` and `ai/` alongside the existing handbook, schema, and foundation layers.
 
