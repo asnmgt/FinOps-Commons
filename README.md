@@ -60,8 +60,9 @@ Funders are signaling clearly that **automation is now a requirement, not a luxu
 1. **If you want the front door,** read this README and the handbook overview at [`handbook/00-overview.md`](./handbook/00-overview.md).
 2. **If you want to see the machine-readable standard,** open [`schema/SCHEMA.md`](./schema/SCHEMA.md) and the YAML examples in [`schema/examples/`](./schema/examples).
 3. **If you want to evaluate your own readiness,** start with [`readiness/foundation-readiness-guide.md`](./readiness/foundation-readiness-guide.md).
-4. **If you want ready-to-adopt policies,** open [`templates/policies/`](./templates/policies). Four templates cover the fiscal policies manual, sponsee-facing guidelines, expense coding, and prospective-project onboarding.
-5. **If you want your AI assistant to answer questions using your organization's policies and thresholds,** set up the [AI plugin](./ai) (`python ai/init.py`, then wire the [MCP server](./ai/mcp-server) into Claude Desktop, Cursor, Continue, or Zed).
+4. **If you want an AI that knows one project's grant terms and commitments,** build a [Finance Context Pack](./ai/context-pack).
+5. **If you want ready-to-adopt policies,** open [`templates/policies/`](./templates/policies). Four templates cover the fiscal policies manual, sponsee-facing guidelines, expense coding, and prospective-project onboarding.
+6. **If you want your AI assistant to answer questions using your organization's policies and thresholds,** set up the [AI plugin](./ai) (`python ai/init.py`, then wire the [MCP server](./ai/mcp-server) into Claude Desktop, Cursor, Continue, or Zed).
 
 ## AI plugin: your policies, your assistant
 

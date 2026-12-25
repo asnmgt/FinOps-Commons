@@ -111,12 +111,14 @@ Any MCP-compatible client can attach to this server over stdio. The command is `
 | `finops://policies/expense-classification-guidelines` | Coding guidelines, rendered |
 | `finops://context/local` | Your `local:` block — chart of accounts, projects, people, notes |
 | `finops://context/full` | The full `context.yaml` as YAML |
+| `finops://context-pack` | One project's [Finance Context Pack](../context-pack), checked and rebuilt each time it is read |
 
 ### Tools (callable actions)
 
 | Tool | Purpose |
 |---|---|
 | `list_policies()` | Enumerate policy documents |
+| `get_context_pack()` | Return the Finance Context Pack (same as the resource) |
 | `render_policy(name)` | Render a policy with your context (same as the resource) |
 | `lookup_variable(name)` | Return a single resolved token (`THRESHOLD_DFO_REVIEW`, `ORG_NAME`, etc.) |
 | `list_variables()` | Dump every token and its resolved value |
