@@ -2,8 +2,8 @@
 # Canonical YAML reference for the funding-accountability interface block
 # in the Core-Satellite schema. See SCHEMA.md for full prose specification.
 
-$schema: "https://commonsfinops.org/schema/funding-block/v0.1"
-$id: "https://commonsfinops.org/schema/funding-block/v0.1#"
+$schema: "https://focommons.org/schema/funding-block/v0.1"
+$id: "https://focommons.org/schema/funding-block/v0.1#"
 title: "Funding Block v0.1"
 description: >
   Machine-readable funding accountability interface for cores and
